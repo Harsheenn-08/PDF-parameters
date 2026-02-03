@@ -8,4 +8,5 @@ The NO₂ values are taken as the input variable and transformed using a sine-ba
 
 ## Results
 Using the transformed data, the values of μ, λ, and c are calculated successfully and reported as the final result of the assignment.
+
 ![Result](image.png)
